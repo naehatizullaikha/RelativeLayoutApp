@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="40dp"
+    android:background="#AEC6CF"
+    android:layout_centerInParent="true"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/iconkeranjang"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/outline_add_shopping_cart_24"
+        app:tint="@android:color/white"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"/>
+    <ImageView
+        android:id="@+id/icontambah"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/outline_add_24"
+        app:tint="@android:color/white"
+        android:layout_alignParentTop="true"/>
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Neha Bouquet"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_centerHorizontal="true"/>
+    <SearchView
+        android:id="@+id/src"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:queryHint="Cari Rekomendasi Produk"
+        android:iconifiedByDefault="false"
+        android:layout_below="@id/text1"
+        android:background="@drawable/bg_search"
+        android:layout_margin="20dp"/>
+    <GridLayout
+        android:id="@+id/gridapp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:layout_below="@id/src"
+        android:paddingTop="20dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_margin="5dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:src="@drawable/buketuang"
+                android:scaleType="centerCrop"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_rounded"
+                android:clipToOutline="true"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bouquet Uang"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_margin="5dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:src="@drawable/buketbunga"
+                android:scaleType="centerCrop"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_rounded"
+                android:clipToOutline="true"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bouquet Bunga"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_margin="5dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:src="@drawable/buketpitasatin"
+                android:scaleType="centerCrop"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_rounded"
+                android:clipToOutline="true"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bouquet Pita satin"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_margin="5dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:src="@drawable/buketcustome"
+                android:scaleType="centerCrop"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_rounded"
+                android:clipToOutline="true"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bouquet Custome"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+
+    </GridLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:layout_alignParentBottom="true">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_alignParentBottom="true"
+            android:padding="10dp"
+            android:gravity="start">
+
+            <ImageView
+                android:id="@+id/beranda"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/outline_home_24"
+                app:tint="@android:color/white"
+                android:layout_gravity="center"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Beranda"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_alignParentBottom="true"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/iconpesan"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/outline_chat_24"
+                app:tint="@android:color/white"
+                android:layout_gravity="center"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pesan"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="vertical"
+            android:layout_alignParentBottom="true"
+            android:padding="10dp">
+            <ImageView
+                android:id="@+id/iconprofil"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/outline_account_circle_24"
+                app:tint="@android:color/white"
+                android:layout_gravity="center"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="profil"
+                android:textSize="14sp"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:paddingTop="5dp"/>
+        </LinearLayout>
+
+    </GridLayout>
+</RelativeLayout>
